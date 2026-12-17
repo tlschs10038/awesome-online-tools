@@ -248,6 +248,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Resume Keyword Matcher](https://trytoolz.com/resume-keyword-matcher/) — Compare your resume with a job description for a match score, missing must-have keywords and formatting red flags, privately in-browser. _Free_
 - [PoE2LootFilter — PoE 2 Loot Filter Generator](https://poe2lootfilter.app/) — Generate custom Path of Exile 2 (1.0) .filter files with strictness presets, currency tiers, Waystone rules, and live drop preview. _Free_
 - [Video Compressor](https://videocompressor.cc/) — Compress videos locally in your browser to preset target sizes up to 720p, with resolution controls and no server upload. _Freemium_
+- [Free Browser Tools by tlschs10038](https://tlschs10038.github.io/tools/) — Fourteen free browser tools for invoices, PDFs, images and pay: they run on your device and never upload a file. _Free_
 
 ### Travel Tools
 
